@@ -1,5 +1,6 @@
-## Hi there 👋
-
+## How's it going?
+I'm Andrew Cobble! I'm a data analyst and AI specialist with a Master of Science in Applied Sociology. 
+I'm trained in Python, Power BI, R, and Stata.
 <!--
 **C0bb13/C0bb13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
